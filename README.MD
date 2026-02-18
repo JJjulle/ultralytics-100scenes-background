@@ -42,3 +42,8 @@ You can add new training configurations directly in `Custom_dataset_fusion.py` b
 * The output directory suffix (to ensure runs do not overwrite each other).
 
 > **Important:** After defining a new config, ensure it is included in the execution loop so that it is actually processed during training.
+
+## Acknowledgements
+
+- [Ultralytics](https://github.com/ultralytics/ultralytics) — for providing the YOLO framework and tooling used throughout this project.
+- [Scenes100 (cvlab-stonybrook)](https://github.com/cvlab-stonybrook/scenes100) — for the Scenes100 dataset and benchmark.
